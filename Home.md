@@ -1,7 +1,13 @@
-[Performance test & Internet snelheid](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#performance-test---internet-snelheid)
-[Afbeeldingen](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#afbeeldingen)
-[Custom fonts/icon fonts](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#custom-fontsicon-fonts)
-[Kleur & kleurenblindheid](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#kleur--kleurenblindheid)
-[Muis/Trackpad](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#muistrackpad)
-[JavaScript (volledig)](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#javascript-volledig)
-[Content/Ad blockers](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#contentad-blockers)
+1. [Performance test & Internet snelheid](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#performance-test---internet-snelheid)
+
+2. [Afbeeldingen](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#afbeeldingen)
+
+3. [Custom fonts/icon fonts](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#custom-fontsicon-fonts)
+
+4. [Kleur & kleurenblindheid](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#kleur--kleurenblindheid)
+
+5. [Muis/Trackpad](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#muistrackpad)
+
+6. [JavaScript (volledig)](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#javascript-volledig)
+
+7. [Content/Ad blockers](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#contentad-blockers)
