@@ -1,1 +1,7 @@
-Welcome to the break-the-web wiki!
+[Performance test & Internet snelheid](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#performance-test---internet-snelheid)
+[Afbeeldingen](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#afbeeldingen)
+[Custom fonts/icon fonts](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#custom-fontsicon-fonts)
+[Kleur & kleurenblindheid](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#kleur--kleurenblindheid)
+[Muis/Trackpad](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#muistrackpad)
+[JavaScript (volledig)](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#javascript-volledig)
+[Content/Ad blockers](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#contentad-blockers)
