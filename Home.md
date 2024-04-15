@@ -11,3 +11,6 @@
 6. [JavaScript (volledig)](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#javascript-volledig)
 
 7. [Content/Ad blockers](https://github.com/lisagjh/break-the-web/blob/main/docs/INSTRUCTIONS.md#contentad-blockers)
+
+
+Ik doe punt 2 en 3
