@@ -12,12 +12,18 @@ Dit is een serif font, wat niet super fijn is om veel tekst te lezen op een sche
 
 ## Icon Fonts
 
-Icon Fonts worden door browsers gezien als tekst. Dit word opeghaald met een HTTP request, en wanneer dit niet lukt of erg traag gaat, resulteert dit in FOUC, flash of unstyled content. Hierdoor kunnen de icons geladen worden als een simpel vierkant, of soms als andere soorten tekens of symbolen. Dit is verwarrend voor de gebruiker.
+Icon Fonts worden door browsers gezien als tekst. Dit word opeghaald met een HTTP request, en wanneer dit niet lukt of erg traag gaat, resulteert dit in FOUC, flash of unstyled content. Hierdoor kunnen de icons geladen worden als een simpel vierkant, of soms als andere soorten tekens of symbolen. Het kan ook dat geladen word als een leeg vlak. Dit is verwarrend voor de gebruiker.
 
 
 Ook worden Icon Fonts over het algemeen als tekst gezien door browsers, waardoor het niet direct accessible is. Zo kan het zijn dat screen readers het icoon overslaan, of unpronouncable zeggen. 
 
 Een beter alternatief zijn SVG icons, omdat svgs semantisch gezien wel afbeeldingen zijn.
+
+
+## Werkt de site verder nog?
+
+Ja. Het laat het er misschien iets minder mooi uit zien, maar het werkt wel.
+
 
 
 * [bron voor icon fonts](https://www.irigoyen.dev/blog/2021/02/17/stop-using-icon-fonts/#flash-of-unstyled-content-(fouc))
