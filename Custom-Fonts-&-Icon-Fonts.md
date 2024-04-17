@@ -22,8 +22,9 @@ Een beter alternatief zijn SVG icons, omdat svgs semantisch gezien wel afbeeldin
 
 ## Werkt de site verder nog?
 
-Ja. Het laat het er misschien iets minder mooi uit zien, maar het werkt wel.
+Ik heb voor de icon fonts een[ project van semester 1 ](https://lisagjh.github.io/the-client-website/)gebruikt waar ik veel icon fonts heb gebruikt, en dit goed kon onderzoeken.
 
+Ja maar nee. De site heeft nog zijn functionaliteit. maar het kan dingen erg onduidelijk maken. Zo is er op bovenstaande site een pijltje te zien wat aanduid dat de navigatie uit en in te klappen is. zonder die pijl, is dit niet te zien, en kan dit zorgen voor verwarring. 
 
 
 * [bron voor icon fonts](https://www.irigoyen.dev/blog/2021/02/17/stop-using-icon-fonts/#flash-of-unstyled-content-(fouc))
