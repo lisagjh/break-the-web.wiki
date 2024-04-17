@@ -1,6 +1,6 @@
 **Onderzoek wat er gebeurt als custom fonts niet kunnen worden geladen en/of getoond. Of dat een icon font niet goed werkt. Werkt de site nog naar behoren?**
 
-## Wat als Custom Fonts niet werken?
+## Wat als custom fonts niet werken?
 
 Als custom fonts niet werken, word automatisch Times gebruikt, het automatische font van de meeste browsers.
 
@@ -9,10 +9,14 @@ Als custom fonts niet werken, word automatisch Times gebruikt, het automatische 
 
 Dit is een serif font, wat niet super fijn is om veel tekst te lezen op een scherm. Hiervoor kun je een fallback meegeven in css, vaak word hier arial, helvetica, sans-serif gebruikt. Dit is ook een font die automatisch in browsers zit ingebouwd, en kan dus altijd geladen worden.
 
+## Werkt de site verder nog?
 
-## Icon Fonts
+Ja. Het kan wel voor problemen zorgen wanneer de tekst in bijvoorbeeld de header specifiek gestyled is, waardoor bij het fallback of Times font de styling er niet goed uit zet, of bijvoorbeeld niet volledig in beeld is.
 
-Icon Fonts worden door browsers gezien als tekst. Dit word opeghaald met een HTTP request, en wanneer dit niet lukt of erg traag gaat, resulteert dit in FOUC, flash of unstyled content. Hierdoor kunnen de icons geladen worden als een simpel vierkant, of soms als andere soorten tekens of symbolen. Het kan ook dat geladen word als een leeg vlak. Dit is verwarrend voor de gebruiker.
+
+## Wat als icon fonts niet werken?
+
+Icon fonts worden door browsers gezien als tekst. Dit word opeghaald met een HTTP request, en wanneer dit niet lukt of erg traag gaat, resulteert dit in FOUC, flash of unstyled content. Hierdoor kunnen de icons geladen worden als een simpel vierkant, of soms als andere soorten tekens of symbolen. Het kan ook dat geladen word als een leeg vlak. Dit is verwarrend voor de gebruiker.
 
 
 Ook worden Icon Fonts over het algemeen als tekst gezien door browsers, waardoor het niet direct accessible is. Zo kan het zijn dat screen readers het icoon overslaan, of unpronouncable zeggen. 
