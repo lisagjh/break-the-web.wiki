@@ -1,5 +1,7 @@
 **Onderzoek wat er gebeurt als custom fonts niet kunnen worden geladen en/of getoond. Of dat een icon font niet goed werkt. Werkt de site nog naar behoren?**
 
+# Custom Fonts
+
 ## Wat als custom fonts niet werken?
 
 Als custom fonts niet werken, word automatisch Times gebruikt, het automatische font van de meeste browsers.
@@ -13,6 +15,11 @@ Dit is een serif font, wat niet super fijn is om veel tekst te lezen op een sche
 
 Ja. Het kan wel voor problemen zorgen wanneer de tekst in bijvoorbeeld de header specifiek gestyled is, waardoor bij het fallback of Times font de styling er niet goed uit zet, of bijvoorbeeld niet volledig in beeld is.
 
+## Hoe kan je dit testen?
+
+Je kan de link naar het stylesheet of document van het font verwijderen/aanpassen zodat het niet meer klopt, en zelf hier de impact van zien. Ik heb hier geen online tools voor kunnen vinden.
+
+# Icon Fonts
 
 ## Wat als icon fonts niet werken?
 
@@ -30,7 +37,13 @@ Ik heb voor de icon fonts een[ project van semester 1 ](https://lisagjh.github.i
 
 Ja maar nee. De site heeft nog zijn functionaliteit. maar het kan dingen erg onduidelijk maken. Zo is er op bovenstaande site een pijltje te zien wat aanduid dat de navigatie uit en in te klappen is. zonder die pijl, is dit niet te zien, en kan dit zorgen voor verwarring. 
 
+## Hoe kan je dit testen?
 
-* [bron voor icon fonts](https://www.irigoyen.dev/blog/2021/02/17/stop-using-icon-fonts/#flash-of-unstyled-content-(fouc))
+Je kan de link naar het stylesheet of document van het font verwijderen/aanpassen zodat het niet meer klopt, en zelf hier de impact van zien. Ik heb hier geen online tools voor kunnen vinden.
+
+
+### Bronnen
+
+* [van alles over icon fonts en alternatieven](https://www.irigoyen.dev/blog/2021/02/17/stop-using-icon-fonts/#flash-of-unstyled-content-(fouc))
 
 
