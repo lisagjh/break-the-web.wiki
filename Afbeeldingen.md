@@ -21,12 +21,6 @@ Dit toont ook weer aan dat de alt van een img erg belangrijk is, en dat het bela
 Ja, het kan alleen voor verwarring zorgen. Het werkt het beste wanneer een image en vaste height en width heeft om layout shifts te voorkomen, en een alt heeft zodat iemand nog steeds wat er zou moeten staan. 
 
 
+## Hoe kan je dit testen?
 
-
-
-
-[Icon Fonts](https://github.com/lisagjh/break-the-web/wiki/Custom-Fonts-&-Icon-Fonts#icon-fonts)
-[Wat als icon fonts niet werken?](https://github.com/lisagjh/break-the-web/wiki/Custom-Fonts-&-Icon-Fonts#wat-als-icon-fonts-niet-werken)
-[Werkt de site verder nog?](https://github.com/lisagjh/break-the-web/wiki/Custom-Fonts-&-Icon-Fonts#werkt-de-site-verder-nog-1)
-[Hoe kan je dit testen?](https://github.com/lisagjh/break-the-web/wiki/Custom-Fonts-&-Icon-Fonts#hoe-kan-je-dit-testen-1)
-[Bronnen](https://github.com/lisagjh/break-the-web/wiki/Custom-Fonts-&-Icon-Fonts#bronnen)
+Dit kan je testen door een onjuist path voor een image in te voeren, en het effect te zien. Ik heb hier geen online tools voor kunnen vinde.
