@@ -23,4 +23,4 @@ Ja, het kan alleen voor verwarring zorgen. Het werkt het beste wanneer een image
 
 ## Hoe kan je dit testen?
 
-Dit kan je testen door een onjuist path voor een image in te voeren, en het effect te zien. Ik heb hier geen online tools voor kunnen vinde.
+Dit kan je testen door een onjuist path voor een image in te voeren, en het effect te zien. Ik heb hier geen online tools voor kunnen vinden.
